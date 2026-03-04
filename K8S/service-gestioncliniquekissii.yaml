@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-gestioncliniquekissii
+  labels:
+    app: gestioncliniquekissii
+spec:
+  ports:
+    - port: 4200
+  selector:
+    app: gestioncliniquekissii
+    tier: frontend
+  type: NodePort
+
+#pour effectuer une base de donnees
+#apiVersion: v1
+#kind: Service
+#metadata:
+#  name: wordpress-mysql
+#  labels:
+#    app: wordpress
+#spec:
+#  ports:
+#    - port: 3306
+#  selector:
+#    app: wordpress
+#    tier: mysql
+#  clusterIP: None

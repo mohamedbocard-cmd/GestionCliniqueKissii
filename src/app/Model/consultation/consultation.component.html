@@ -1,0 +1,26 @@
+<form [formGroup]="consultationForm" (ngSubmit)="onSubmit()">
+  <div>
+    <label for="codecons">Code consultation :</label>
+    <input id="codecons" type="text" formControlName="codecons" />
+  </div>
+
+  <div>
+    <label for="dateconsultation">Date de consultation :</label>
+    <input id="dateconsultation" type="date" formControlName="dateconsultation" />
+  </div>
+
+  <div>
+    <label for="rapport">Rapport :</label>
+    <textarea id="rapport" formControlName="rapport"></textarea>
+  </div>
+
+  <div>
+    <label for="idpatient">Patient :</label>
+    <select id="idpatient" formControlName="idpatient">
+      <option value="">-- Sélectionner un patient --</option>
+      <option *ngFor="let p of patientForm" [value]="p.idpatient">{{ p.nom }}</option>
+    </select>
+  </div>
+
+  <button type="submit" [disabled]="!consultationForm.valid">Enregistrer</button>
+</form>

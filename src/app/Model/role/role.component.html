@@ -1,0 +1,17 @@
+<form [formGroup]="roleForm" (ngSubmit)="onSubmit()">
+  <label>Nom du Role:
+    <input formControlName="name"/>
+  </label>
+  <div *ngIf="roleForm.get('name')?.invalid && roleForm.get('name')?.touched">
+    Le nom du role est requis.
+  </div>
+
+  <div>
+    <label>
+      <input type="checkbox" formControlName="isActive" />
+      Actif
+    </label>
+  </div>
+
+  <button type="submit">Enregistrer</button>
+</form>

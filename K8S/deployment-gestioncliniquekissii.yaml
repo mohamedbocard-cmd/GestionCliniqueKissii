@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: deployment-gestioncliniquekissii
+  labels:
+    app: gestioncliniquekissii
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: gestioncliniquekissii
+  template:
+    metadata:
+      labels:
+        app: gestioncliniquekissii
+    spec:
+      containers:
+        - name: gestioncliniquekissii-container
+          image: mohameddiagana/gestioncliniquekissii:0.0.1
+          ports:
+            - containerPort: 4200

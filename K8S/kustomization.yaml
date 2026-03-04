@@ -1,0 +1,4 @@
+resources:
+  - deployment-gestioncliniquekissii.yaml
+  - service-gestioncliniquekissii.yaml
+#  - namespace-gestioncliniquekissii.yaml

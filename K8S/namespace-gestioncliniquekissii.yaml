@@ -1,0 +1,7 @@
+# namespace-gestioncliniquekissii.yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: app-gestioncliniquekissii
+  labels:
+    name: app-gestioncliniquekissii
